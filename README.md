@@ -36,14 +36,14 @@ Make sure you have GCC installed.
 
 1. Clone the repository:
 
-```bash
-https://github.com/HoudaBelamri/C.WORKS.git
+```bash[
+https://github.com/HoudaBelamri/C.WORKS.git](https://github.com/HoudaBelamri/Taxi-Station-Management-System.git)
 ```
 
 2. Navigate to the project folder:
 
 ```bash
-cd C.WORKS
+cd Taxi-Station-Management-System
 ```
 
 3. Compile the program:
@@ -85,4 +85,4 @@ Academic Year: 2026–2027
 
 ---
 
-*This project was developed for educational purposes as part of our university programming coursework.*
+This project was developed for educational purposes as part of our university programming coursework.
